@@ -7,7 +7,7 @@ from dotenv import load_dotenv
 def load_config(env: str = None):
     """Load config from .env file + host environment variables."""
     env = env or os.getenv("ENV", "dev")
-    env_file = Path(__file__).parent.parent / "envs" / f".env.{env}"
+    env_file = Path(__file__).parent.parent / "env" / f".env.{env}"
     if env_file.exists():
         load_dotenv(env_file, override=False)
     return Settings()

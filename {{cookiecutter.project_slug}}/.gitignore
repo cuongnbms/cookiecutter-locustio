@@ -1,4 +1,4 @@
-# Secrets (root-level .env only — envs/.env.* are tracked)
+# Secrets (root-level .env only — env/.env.* are tracked)
 .env
 
 # Python

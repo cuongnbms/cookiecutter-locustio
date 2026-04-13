@@ -53,7 +53,7 @@ AUTH_TOKEN=my-secret-token make functional
   - `load.py` — Load test with weighted tasks and wait times.
   - `functional.py` — Sequential functional test with assertions.
 - `lib/` — Shared utilities (config loader).
-- `envs/` — Per-environment `.env` files (non-secret defaults).
+- `env/` — Per-environment `.env` files (non-secret defaults).
 
 ## Adding New Tasks
 

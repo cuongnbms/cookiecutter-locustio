@@ -15,7 +15,6 @@ def main():
     run("git init")
     run("git add .")
     run('git commit -m "Initial commit from cookiecutter-locustio"')
-    run("uv sync")
 
 
 if __name__ == "__main__":
