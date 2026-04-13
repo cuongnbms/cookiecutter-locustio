@@ -1,0 +1,7 @@
+{
+  "project_name": "My Service Load Test",
+  "project_slug": "{{ cookiecutter.project_name.lower().replace(' ', '-') }}",
+  "target_host": "http://localhost:8080",
+  "author": "Your Name",
+  "description": "Load and functional tests for My Service"
+}
